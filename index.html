@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Suresh Murmu — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS (Animate on Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/your_kit_id.js" crossorigin="anonymous"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Smooth scrolling in modern browsers -->
+  <style>html { scroll-behavior: smooth; }</style>
+</head>
+<body class="light">
+
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Suresh's <span>Portfolio</span></a>
+
+      <nav id="nav" class="nav">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Open menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero" data-aos="fade-up">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Hi, I'm <span class="accent">Suresh Murmu</span></h1>
+        <p class="lead">Web Developer • UI/UX Designer — I build clean, accessible, responsive experiences.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#contact">Hire Me</a>
+          <a class="btn outline" href="/assets/YourName_CV.pdf" download>Download CV</a>
+        </div>
+
+        <div class="social">
+          <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-photo" data-aos="zoom-in">
+        <div class="photo-frame">
+          <img src="suresh.jpg" alt="Suresh Murmu — profile photo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about" data-aos="fade-up">
+    <div class="container section-grid">
+      <div class="about-photo" data-aos="fade-right">
+        <img src="suresh.jpg" alt="Suresh Murmu">
+      </div>
+
+      <div class="about-content" data-aos="fade-left">
+        <h2>About Me</h2>
+        <p class="muted">I’m a passionate developer focused on building accessible and delightful web experiences. I enjoy working on full-stack projects, designing interfaces, and learning the latest web technologies.</p>
+
+        <ul class="highlights">
+          <li><strong>5+ years</strong> in front-end development</li>
+          <li><strong>React / Vue / Vanilla JS</strong></li>
+          <li><strong>UI/UX design</strong> and prototyping</li>
+        </ul>
+
+        <div class="about-cta">
+          <a class="btn primary" href="#projects">See Projects</a>
+          <a class="btn outline" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills" data-aos="fade-up">
+    <div class="container">
+      <h2>Skills</h2>
+      <p class="muted">A selection of technologies and strengths I use daily.</p>
+
+      <div class="skills-grid">
+        <!-- Skill card -->
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="50">
+          <h3>Frontend</h3>
+          <div class="skill-list">
+            <div class="skill-row">
+              <span>HTML & CSS</span>
+              <div class="progress"><div class="progress-fill" style="width:95%"></div></div>
+            </div>
+            <div class="skill-row">
+              <span>JavaScript</span>
+              <div class="progress"><div class="progress-fill" style="width:90%"></div></div>
+            </div>
+            <div class="skill-row">
+              <span>React</span>
+              <div class="progress"><div class="progress-fill" style="width:85%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+          <h3>Design</h3>
+          <div class="skill-list">
+            <div class="skill-row">
+              <span>Figma</span>
+              <div class="progress"><div class="progress-fill" style="width:88%"></div></div>
+            </div>
+            <div class="skill-row">
+              <span>UX Research</span>
+              <div class="progress"><div class="progress-fill" style="width:80%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="150">
+          <h3>Backend</h3>
+          <div class="skill-list">
+            <div class="skill-row">
+              <span>Node.js</span>
+              <div class="progress"><div class="progress-fill" style="width:75%"></div></div>
+            </div>
+            <div class="skill-row">
+              <span>Databases</span>
+              <div class="progress"><div class="progress-fill" style="width:70%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects" data-aos="fade-up">
+    <div class="container">
+      <h2>Projects</h2>
+      <p class="muted">Selected work — click to view live demos or the code.</p>
+
+      <div class="projects-grid">
+        <!-- Project card -->
+        <article class="project-card" data-aos="zoom-in" data-aos-delay="50">
+          <div class="project-thumb">
+            <img src="assets/project1.png" alt="Project 1 screenshot">
+          </div>
+          <div class="project-body">
+            <h3>Project One</h3>
+            <p class="muted">A modern single-page app that demonstrates responsive layouts and animations.</p>
+            <div class="project-actions">
+              <a class="btn small" href="#" target="_blank">Live Demo</a>
+              <a class="btn small outline" href="#" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="project-thumb">
+            <img src="assets/project2.png" alt="Project 2 screenshot">
+          </div>
+          <div class="project-body">
+            <h3>Project Two</h3>
+            <p class="muted">Design-focused landing with an emphasis on accessibility and fast interactions.</p>
+            <div class="project-actions">
+              <a class="btn small" href="#" target="_blank">Live Demo</a>
+              <a class="btn small outline" href="#" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Add more project cards as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact" data-aos="fade-up">
+    <div class="container">
+      <h2>Contact</h2>
+      <p class="muted">Want to work together or have a question? Send a message.</p>
+
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required minlength="2" placeholder="Your name">
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com">
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required minlength="6" placeholder="Tell me about your project..."></textarea>
+          </div>
+
+          <div class="form-row actions">
+            <button type="submit" class="btn primary">Send Message</button>
+            <div id="formStatus" class="form-status" aria-live="polite"></div>
+          </div>
+        </form>
+
+        <aside class="contact-info">
+          <div class="card">
+            <h3>Email</h3>
+            <a href="mailto:youremail@example.com">youremail@example.com</a>
+          </div>
+          <div class="card">
+            <h3>Social</h3>
+            <div class="social">
+              <a href="#" aria-label="LinkedIn" class="social-link"><i class="fab fa-linkedin"></i> LinkedIn</a><br/>
+              <a href="#" aria-label="GitHub" class="social-link"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Location</h3>
+            <p class="muted">City, Country</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Suresh Murmu. All rights reserved.</p>
+      <nav>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js" defer></script>
+
+  <!-- EmailJS (OPTIONAL for client-side emails) -->
+  <!-- <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+  <script>emailjs.init('YOUR_EMAILJS_USER_ID');</script> -->
+
+</body>
+</html>
